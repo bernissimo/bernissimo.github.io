@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bernissimo.twa",
+        "sha256_cert_fingerprints": ["B5:7B:2C:3A:0A:4D:46:62:B6:8C:B5:40:8E:CB:E1:4A:3F:49:75:11:9C:19:61:C1:B7:AA:C8:28:87:41:31:57"]
+      }
+    }]
